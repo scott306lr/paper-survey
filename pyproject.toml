@@ -6,17 +6,21 @@ requires-python = ">=3.10"
 
 [tool.uv]
 package = false
+# `evals` holds what only the evaluation needs. It is there by default so that its tests
+# and types are checked with the rest; CI runs the tests of the skill without it.
+default-groups = ["dev", "evals"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
-pythonpath = ["skills/paper-survey/scripts"]
+testpaths = ["tests", "evals"]
+pythonpath = ["skills/paper-survey/scripts", "."]
 # The tests run side by side; 8 is polite on a shared machine.
 addopts = ["-p", "pytester", "-n", "auto", "--maxprocesses=8"]
 
 [tool.basedpyright]
-include = ["skills", "tests"]
+include = ["skills", "tests", "evals"]
 extraPaths = ["skills/paper-survey/scripts"]
 pythonVersion = "3.10"
+stubPath = "evals/typings"
 
 [dependency-groups]
 dev = [
@@ -24,4 +28,8 @@ dev = [
     "pytest>=9.2.0",
     "pytest-xdist>=3.9.0",
     "ruff>=0.17.8",
+]
+evals = [
+    "numpy>=2",
+    "scikit-learn>=1.7",
 ]
