@@ -1,6 +1,15 @@
 {
   "name": "paper-survey",
   "owner": { "name": "scott306lr" },
-  "description": "The paper-survey plugin.",
-  "plugins": [{ "name": "paper-survey", "source": "./" }]
+  "description": "The paper-survey plugin, which now lives in scott306lr/lr-skills.",
+  "plugins": [
+    {
+      "name": "paper-survey",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/scott306lr/lr-skills.git",
+        "path": "plugins/paper-survey"
+      }
+    }
+  ]
 }

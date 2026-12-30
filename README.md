@@ -1,5 +1,9 @@
 # paper-survey
 
+> **Moved to [lr-skills](https://github.com/scott306lr/lr-skills/tree/main/plugins/paper-survey).**
+> The code here is the last version before the move. If you installed the plugin from here,
+> this gets you the current one: `claude plugin update paper-survey@paper-survey`
+
 A Claude Code plugin that surveys a research field, for a researcher who wants to know what
 to read, what works best today, and what is new. It searches
 [Semantic Scholar](https://www.semanticscholar.org/) for your question, follows citations
@@ -34,8 +38,8 @@ documentation and blogs say.
 You need Claude Code, Python 3.10 or newer, and macOS or Linux.
 
 ```bash
-claude plugin marketplace add scott306lr/paper-survey
-claude plugin install paper-survey@paper-survey
+claude plugin marketplace add scott306lr/lr-skills
+claude plugin install paper-survey@lr-skills
 ```
 
 ### Set up your Semantic Scholar key
@@ -76,7 +80,7 @@ Weeks later, bring it up to date with the same command:
 /paper-survey:paper-survey bring the survey in my-survey/ up to date
 ```
 
-To update the plugin, run `claude plugin update paper-survey@paper-survey` and restart
+To update the plugin, run `claude plugin update paper-survey@lr-skills` and restart
 Claude Code.
 
 ## How far to trust it
